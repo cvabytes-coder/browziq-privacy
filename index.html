@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BROWZIQ — Privacy Policy</title>
+<style>
+  :root { --gold:#D97706; --brown:#5C3D1F; --bg:#FFFFFF; --muted:#6B7280; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--brown);
+         font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+         line-height: 1.65; padding: 28px 20px 64px; }
+  main { max-width: 760px; margin: 0 auto; }
+  header { text-align:center; margin-bottom: 32px; }
+  .logo { width:72px; height:72px; border-radius:50%; margin:0 auto 12px;
+          background: radial-gradient(circle at 30% 30%, #FFF3C4, #F59E0B 55%, #B45309 95%);
+          box-shadow: 0 0 24px rgba(245,158,11,.35); }
+  h1 { font-size: 26px; letter-spacing:.14em; margin:0; color:var(--gold); font-weight:800; }
+  .sub { color:var(--muted); font-size: 12px; letter-spacing:.12em; text-transform:uppercase; margin-top:6px; }
+  h2 { font-size: 17px; margin-top: 30px; color: var(--brown); border-bottom:1px solid #F1E4C8; padding-bottom:6px; }
+  p, li { font-size: 14px; color:#3F2C0E; }
+  ul { padding-left: 20px; }
+  .card { background:#FFFDF8; border:1px solid #E7D9B9; border-radius:16px; padding:16px 18px; margin:18px 0; }
+  a { color: var(--gold); word-break: break-word; }
+  footer { margin-top: 40px; text-align:center; color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo"></div>
+    <h1>BROWZIQ</h1>
+    <div class="sub">Privacy Policy</div>
+  </header>
+
+  <div class="card">
+    <strong>Effective Date:</strong> December 26, 2026<br>
+    <strong>App:</strong> BROWZIQ (com.browziq.browser)<br>
+    <strong>Developer:</strong> cvabytes-coder
+  </div>
+
+  <p>BROWZIQ is a local-first Android web browser with optional gamified features (ManaCore, Card Duel, visit tasks). This Privacy Policy explains what data the app accesses, how it is stored, and your choices.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p><strong>We do not require an account and do not collect personal information on our servers.</strong></p>
+  <ul>
+    <li><strong>Browsing data</strong> (history, bookmarks, tabs, cookies, cache, local storage) is stored locally on your device and can be cleared anytime via <em>Tools → Clear Data</em>.</li>
+    <li><strong>Downloads</strong> are saved locally to your device storage; download history is stored on-device.</li>
+    <li><strong>ManaCore data</strong> (mana balance, rank, task cooldowns, card game state, transaction records) is stored locally using Android SharedPreferences.</li>
+    <li><strong>Project Manager files</strong> are accessed only for folders you explicitly pick via Android’s Storage Access Framework.</li>
+  </ul>
+
+  <h2>2. Permissions</h2>
+  <ul>
+    <li><strong>Internet &amp; Network State</strong> — required to browse websites and fetch app configuration.</li>
+    <li><strong>Camera / Microphone</strong> — requested only when a website asks for video/audio capture; you can allow or deny per site.</li>
+    <li><strong>Notifications</strong> — optional; used only for Android system features if enabled.</li>
+    <li><strong>Storage</strong> — used for file downloads and Project Manager on supported Android versions.</li>
+  </ul>
+
+  <h2>3. Third-Party Websites</h2>
+  <p>When you visit a website, that site may collect data according to its own privacy policy. BROWZIQ does not control third-party websites. Cookies and site storage can be cleared in-app.</p>
+
+  <h2>4. Remote Configuration &amp; Tasks</h2>
+  <p>BROWZIQ may fetch a public JSON configuration file (hosted on Google Drive) containing task URLs and app settings. This fetch does not send personal identifiers; it is cached locally for up to 1 hour.</p>
+
+  <h2>5. Ads and Rewards</h2>
+  <p>If ads or rewarded-ad features are enabled in a future version, third-party ad SDKs (such as Google AdMob or AppLovin) may process device identifiers as described in their policies. Currently, only local placeholder ads may be shown.</p>
+
+  <h2>6. Data Sharing</h2>
+  <p>We do not sell, rent, or share your personal data. Data stays on your device unless you explicitly share it (e.g., exporting a ZIP or opening a downloaded file).</p>
+
+  <h2>7. Children’s Privacy</h2>
+  <p>BROWZIQ is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+
+  <h2>8. Security</h2>
+  <p>All browser and ManaCore data is stored locally in app-private storage. No method of transmission over the internet is 100% secure; use caution when browsing untrusted sites.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this policy occasionally. Changes will be posted on this page with an updated effective date.</p>
+
+  <h2>10. Contact</h2>
+  <p>For privacy questions, open an issue or contact via GitHub:<br>
+  <a href="https://github.com/cvabytes-coder">https://github.com/cvabytes-coder</a></p>
+
+  <footer>© 2026 BROWZIQ · cvabytes-coder</footer>
+</main>
+</body>
+</html>
